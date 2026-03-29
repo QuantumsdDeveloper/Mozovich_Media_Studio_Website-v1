@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>موزوفيتش ميديا استوديو | منصة صناعة المحتوى بالذكاء الاصطناعي</title>
+  <meta name="description" content="موزوفيتش ميديا استوديو — منصة متكاملة لصناعة المحتوى الرقمي المدعومة بالذكاء الاصطناعي. أنشئ فيديوهات، بودكاست، ومنشورات احترافية في ثوانٍ." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== CURSOR GLOW ===== -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- ===== PARTICLES ===== -->
+  <div class="particles" id="particles"></div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <div class="logo-icon">
+          <svg viewBox="0 0 40 40" fill="none">
+            <path d="M20 4L36 13V27L20 36L4 27V13L20 4Z" stroke="url(#logoGrad)" stroke-width="2" fill="none"/>
+            <path d="M20 10L30 16V24L20 30L10 24V16L20 10Z" fill="url(#logoGrad)" opacity="0.3"/>
+            <circle cx="20" cy="20" r="4" fill="url(#logoGrad)"/>
+            <defs>
+              <linearGradient id="logoGrad" x1="4" y1="4" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#a855f7"/>
+                <stop offset="100%" stop-color="#06b6d4"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <span class="logo-text">موزوفيتش<span class="logo-accent"> ميديا</span></span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#features" class="nav-link">الميزات</a></li>
+        <li><a href="#how-it-works" class="nav-link">كيف يعمل</a></li>
+        <li><a href="#pricing" class="nav-link">الأسعار</a></li>
+        <li><a href="#testimonials" class="nav-link">آراء العملاء</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="#" class="btn-ghost">تسجيل الدخول</a>
+        <a href="#" class="btn-primary">ابدأ مجاناً</a>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="القائمة">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-orb hero-orb-1"></div>
+      <div class="hero-orb hero-orb-2"></div>
+      <div class="hero-orb hero-orb-3"></div>
+      <div class="hero-grid"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        <span>منصة الذكاء الاصطناعي #1 للمحتوى العربي</span>
+      </div>
+
+      <h1 class="hero-title">
+        اصنع محتوى
+        <span class="gradient-text">استثنائياً</span>
+        <br />بقوة الذكاء الاصطناعي
+      </h1>
+
+      <p class="hero-subtitle">
+        موزوفيتش ميديا استوديو يمنحك أدوات ذكاء اصطناعي متطورة لإنشاء فيديوهات، بودكاست، سكريبت، ومنشورات احترافية — في دقائق لا ساعات.
+      </p>
+
+      <div class="hero-cta">
+        <a href="#" class="btn-primary btn-lg">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5,3 19,12 5,21"/></svg>
+          ابدأ مجاناً الآن
+        </a>
+        <a href="#how-it-works" class="btn-outline btn-lg">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="10,8 16,12 10,16"/></svg>
+          شاهد كيف يعمل
+        </a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-number" data-target="50000">0</span>
+          <span class="stat-suffix">+</span>
+          <span class="stat-label">صانع محتوى</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number" data-target="2">0</span>
+          <span class="stat-suffix">M+</span>
+          <span class="stat-label">قطعة محتوى أُنشئت</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number" data-target="98">0</span>
+          <span class="stat-suffix">%</span>
+          <span class="stat-label">رضا العملاء</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-card-wrapper">
+        <div class="hero-card">
+          <div class="card-header">
+            <div class="card-dots">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="card-title">استوديو الذكاء الاصطناعي</span>
+          </div>
+          <div class="card-body">
+            <div class="ai-prompt-box">
+              <div class="prompt-label">📝 الفكرة</div>
+              <div class="prompt-text typing-text" id="typingText">أنشئ فيديو عن فوائد التأمل اليومي...</div>
+            </div>
+            <div class="ai-arrow">
+              <div class="arrow-line"></div>
+              <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="#a855f7" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              <span class="arrow-label">الذكاء الاصطناعي يعمل</span>
+            </div>
+            <div class="ai-outputs">
+              <div class="output-item output-video">
+                <div class="output-icon">🎬</div>
+                <div class="output-info">
+                  <span class="output-name">فيديو يوتيوب</span>
+                  <div class="output-bar"><div class="output-fill" style="--w:90%"></div></div>
+                </div>
+                <span class="output-tag">جاهز</span>
+              </div>
+              <div class="output-item output-script">
+                <div class="output-icon">📄</div>
+                <div class="output-info">
+                  <span class="output-name">السكريبت</span>
+                  <div class="output-bar"><div class="output-fill" style="--w:75%"></div></div>
+                </div>
+                <span class="output-tag">جاهز</span>
+              </div>
+              <div class="output-item output-social">
+                <div class="output-icon">📱</div>
+                <div class="output-info">
+                  <span class="output-name">منشورات سوشيال</span>
+                  <div class="output-bar"><div class="output-fill" style="--w:60%"></div></div>
+                </div>
+                <span class="output-tag processing">يعمل...</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="floating-badge fb-1">
+          <span>⚡</span> معالجة فائقة السرعة
+        </div>
+        <div class="floating-badge fb-2">
+          <span>🌐</span> عربي وإنجليزي
+        </div>
+        <div class="floating-badge fb-3">
+          <span>🎯</span> دقة 98%
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TRUSTED BY ===== -->
+  <section class="trusted">
+    <p class="trusted-label">موثوق من قِبَل أكبر الشركات والمبدعين</p>
+    <div class="trusted-scroll">
+      <div class="trusted-track">
+        <span>MBC Group</span>
+        <span>OSN+</span>
+        <span>Rotana Media</span>
+        <span>AJ+</span>
+        <span>Shahid</span>
+        <span>TikTok MENA</span>
+        <span>Google MENA</span>
+        <span>MBC Group</span>
+        <span>OSN+</span>
+        <span>Rotana Media</span>
+        <span>AJ+</span>
+        <span>Shahid</span>
+        <span>TikTok MENA</span>
+        <span>Google MENA</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURES ===== -->
+  <section class="features" id="features">
+    <div class="section-container">
+      <div class="section-header">
+        <div class="section-badge">الميزات</div>
+        <h2 class="section-title">كل ما تحتاجه لصناعة محتوى <span class="gradient-text">مذهل</span></h2>
+        <p class="section-subtitle">منصة متكاملة بأدوات ذكاء اصطناعي متخصصة لكل نوع من أنواع المحتوى</p>
+      </div>
+
+      <div class="features-grid">
+
+        <div class="feature-card feature-large" data-aos="fade-up">
+          <div class="feature-glow"></div>
+          <div class="feature-icon-wrap">
+            <div class="feature-icon">🎬</div>
+          </div>
+          <h3>صناعة الفيديو بالذكاء الاصطناعي</h3>
+          <p>حوّل أفكارك إلى فيديوهات احترافية مع مونتاج تلقائي، مؤثرات بصرية، وصوت AI واقعي — بدون خبرة سابقة.</p>
+          <div class="feature-tags">
+            <span>Auto-Edit</span>
+            <span>Voice Over AI</span>
+            <span>4K Export</span>
+          </div>
+        </div>
+
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="feature-glow"></div>
+          <div class="feature-icon-wrap">
+            <div class="feature-icon">🎙️</div>
+          </div>
+          <h3>بودكاست وأصوات AI</h3>
+          <p>أصوات بشرية واقعية بعشرات اللهجات العربية والإنجليزية. أنشئ بودكاست كامل من نص في دقائق.</p>
+          <div class="feature-tags">
+            <span>20+ صوت</span>
+            <span>لهجات عربية</span>
+          </div>
+        </div>
+
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="150">
+          <div class="feature-glow"></div>
+          <div class="feature-icon-wrap">
+            <div class="feature-icon">✍️</div>
+          </div>
+          <h3>كتابة السكريبت والمحتوى</h3>
+          <p>كاتب AI ذكي يُنشئ سكريبتات، مقالات، تعليقات، وأوصاف SEO محسّنة بالعربية والإنجليزية.</p>
+          <div class="feature-tags">
+            <span>SEO Optimized</span>
+            <span>عربي / إنجليزي</span>
+          </div>
+        </div>
+
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="feature-glow"></div>
+          <div class="feature-icon-wrap">
+            <div class="feature-icon">📱</div>
+          </div>
+          <h3>أتمتة السوشيال ميديا</h3>
+          <p>جدوِل ونشر على جميع منصاتك تلقائياً مع اقتراحات المحتوى المخصصة لجمهورك.</p>
+          <div class="feature-tags">
+            <span>Instagram</span>
+            <span>TikTok</span>
+            <span>X</span>
+          </div>
+        </div>
+
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="250">
+          <div class="feature-glow"></div>
+          <div class="feature-icon-wrap">
+            <div class="feature-icon">🖼️</div>
+          </div>
+          <h3>توليد الصور والثامبنيلز</h3>
+          <p>أنشئ صور فريدة وثامبنيلات جذابة بالذكاء الاصطناعي تناسب هويتك البصرية تماماً.</p>
+          <div class="feature-tags">
+            <span>AI Images</span>
+            <span>Thumbnails</span>
+          </div>
+        </div>
+
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="feature-glow"></div>
+          <div class="feature-icon-wrap">
+            <div class="feature-icon">📊</div>
+          </div>
+          <h3>تحليلات وتقارير ذكية</h3>
+          <p>داشبورد تحليلات متكامل يتتبع أداء محتواك ويقترح تحسينات مدعومة بالبيانات.</p>
+          <div class="feature-tags">
+            <span>Real-time</span>
+            <span>AI Insights</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HOW IT WORKS ===== -->
+  <section class="how-it-works" id="how-it-works">
+    <div class="section-container">
+      <div class="section-header">
+        <div class="section-badge">كيف يعمل</div>
+        <h2 class="section-title">ثلاث خطوات بسيطة لمحتوى <span class="gradient-text">احترافي</span></h2>
+        <p class="section-subtitle">من الفكرة إلى المحتوى المنشور في دقائق معدودة</p>
+      </div>
+
+      <div class="steps-wrapper">
+        <div class="steps-line"></div>
+        <div class="steps-grid">
+
+          <div class="step-card" data-aos="fade-up">
+            <div class="step-number">01</div>
+            <div class="step-icon">💡</div>
+            <h3>أدخل فكرتك</h3>
+            <p>اكتب فكرتك بالعربية أو الإنجليزية، وحدد نوع المحتوى والمنصة المستهدفة.</p>
+          </div>
+
+          <div class="step-card" data-aos="fade-up" data-aos-delay="150">
+            <div class="step-number">02</div>
+            <div class="step-icon">⚡</div>
+            <h3>الذكاء الاصطناعي يعمل</h3>
+            <p>تقنيات AI متطورة تُحلل وتُولّد المحتوى المناسب بأعلى جودة ممكنة تلقائياً.</p>
+          </div>
+
+          <div class="step-card" data-aos="fade-up" data-aos-delay="300">
+            <div class="step-number">03</div>
+            <div class="step-icon">🚀</div>
+            <h3>انشر وانجح</h3>
+            <p>راجع، عدّل بلمسة واحدة، ثم انشر مباشرة على منصاتك أو حمّله لجهازك.</p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRICING ===== -->
+  <section class="pricing" id="pricing">
+    <div class="section-container">
+      <div class="section-header">
+        <div class="section-badge">الأسعار</div>
+        <h2 class="section-title">خطط تناسب <span class="gradient-text">جميع المبدعين</span></h2>
+        <p class="section-subtitle">ابدأ مجاناً واترقِّ عندما تكبر</p>
+      </div>
+
+      <div class="pricing-toggle">
+        <span class="toggle-label active" id="monthlyLabel">شهري</span>
+        <div class="toggle-switch" id="billingToggle">
+          <div class="toggle-thumb"></div>
+        </div>
+        <span class="toggle-label" id="yearlyLabel">سنوي <span class="save-badge">وفّر 30%</span></span>
+      </div>
+
+      <div class="pricing-grid">
+
+        <div class="pricing-card" data-aos="fade-up">
+          <div class="plan-name">المبتدئ</div>
+          <div class="plan-price">
+            <span class="price-currency">$</span>
+            <span class="price-amount monthly-price">0</span>
+            <span class="price-period">/شهر</span>
+          </div>
+          <p class="plan-desc">مثالي للبدء واستكشاف الأدوات</p>
+          <ul class="plan-features">
+            <li><span class="check">✓</span> 10 قطع محتوى / شهر</li>
+            <li><span class="check">✓</span> دقيقتان فيديو</li>
+            <li><span class="check">✓</span> 5 أصوات AI</li>
+            <li><span class="check">✓</span> منصة واحدة</li>
+            <li><span class="x">✗</span> تحليلات متقدمة</li>
+            <li><span class="x">✗</span> API Access</li>
+          </ul>
+          <a href="#" class="btn-outline btn-full">ابدأ مجاناً</a>
+        </div>
+
+        <div class="pricing-card pricing-popular" data-aos="fade-up" data-aos-delay="100">
+          <div class="popular-badge">الأكثر شيوعاً ⭐</div>
+          <div class="plan-name">المحترف</div>
+          <div class="plan-price">
+            <span class="price-currency">$</span>
+            <span class="price-amount monthly-price" data-monthly="49" data-yearly="34">49</span>
+            <span class="price-period">/شهر</span>
+          </div>
+          <p class="plan-desc">للمبدعين الجادين وصناع المحتوى</p>
+          <ul class="plan-features">
+            <li><span class="check">✓</span> محتوى غير محدود</li>
+            <li><span class="check">✓</span> 60 دقيقة فيديو / شهر</li>
+            <li><span class="check">✓</span> 20 صوت AI</li>
+            <li><span class="check">✓</span> جميع المنصات</li>
+            <li><span class="check">✓</span> تحليلات متقدمة</li>
+            <li><span class="x">✗</span> API Access</li>
+          </ul>
+          <a href="#" class="btn-primary btn-full">ابدأ الآن</a>
+        </div>
+
+        <div class="pricing-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="plan-name">المؤسسات</div>
+          <div class="plan-price">
+            <span class="price-currency">$</span>
+            <span class="price-amount monthly-price" data-monthly="149" data-yearly="104">149</span>
+            <span class="price-period">/شهر</span>
+          </div>
+          <p class="plan-desc">للشركات والفِرق الكبيرة</p>
+          <ul class="plan-features">
+            <li><span class="check">✓</span> كل شيء في المحترف</li>
+            <li><span class="check">✓</span> فيديو غير محدود</li>
+            <li><span class="check">✓</span> أصوات مخصصة</li>
+            <li><span class="check">✓</span> API Access كامل</li>
+            <li><span class="check">✓</span> مدير حساب مخصص</li>
+            <li><span class="check">✓</span> White-label</li>
+          </ul>
+          <a href="#" class="btn-ghost btn-full">تواصل معنا</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="testimonials" id="testimonials">
+    <div class="section-container">
+      <div class="section-header">
+        <div class="section-badge">آراء العملاء</div>
+        <h2 class="section-title">ماذا يقول <span class="gradient-text">مبدعونا</span></h2>
+      </div>
+
+      <div class="testimonials-track-wrapper">
+        <div class="testimonials-track" id="testimonialsTrack">
+
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p>"موزوفيتش غيّر طريقة عملي بالكامل. ما كان يستغرق 8 ساعات أصبح يتم في 30 دقيقة. الجودة مذهلة."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar" style="background: linear-gradient(135deg, #a855f7, #06b6d4)">أم</div>
+              <div>
+                <strong>أحمد المنصوري</strong>
+                <span>يوتيوبر | 2.3M مشترك</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p>"أخيراً منصة عربية تفهم احتياجاتنا! الأصوات العربية واقعية جداً. عملاؤنا لا يصدقون أنها AI."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar" style="background: linear-gradient(135deg, #f59e0b, #ef4444)">سر</div>
+              <div>
+                <strong>سارة الرشيد</strong>
+                <span>مديرة إبداعية | Rotana Digital</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p>"استثمار ممتاز. وفّرنا أكثر من 70% من تكاليف الإنتاج مع رفع جودة المحتوى بشكل ملحوظ."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar" style="background: linear-gradient(135deg, #10b981, #06b6d4)">كح</div>
+              <div>
+                <strong>خالد الحربي</strong>
+                <span>مؤسس | MediaHub Arabia</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p>"الأداة التي كنت أحلم بها. أنشئت 50 قطعة محتوى في أسبوع واحد. فريق الدعم رائع."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar" style="background: linear-gradient(135deg, #ec4899, #a855f7)">نع</div>
+              <div>
+                <strong>نورة العتيبي</strong>
+                <span>إنفلونسر | 890K متابع</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p>"الـ API سمح لنا بدمج الخدمة مباشرة في تطبيقنا. التكامل كان سلس ومحترف جداً."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar" style="background: linear-gradient(135deg, #06b6d4, #10b981)">عش</div>
+              <div>
+                <strong>عمر الشمري</strong>
+                <span>CTO | TechArabia Startup</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA SECTION ===== -->
+  <section class="cta-section">
+    <div class="cta-container">
+      <div class="cta-orb cta-orb-1"></div>
+      <div class="cta-orb cta-orb-2"></div>
+      <div class="cta-content">
+        <h2>جاهز لتحويل محتواك؟</h2>
+        <p>انضم إلى أكثر من 50,000 صانع محتوى يصنعون المستقبل مع موزوفيتش</p>
+        <div class="cta-actions">
+          <a href="#" class="btn-primary btn-lg btn-cta">
+            ابدأ مجاناً — بدون بطاقة ائتمان
+          </a>
+          <p class="cta-note">✓ مجاناً للأبد &nbsp; ✓ لا حاجة لبطاقة &nbsp; ✓ إلغاء في أي وقت</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-top">
+
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <div class="logo-icon">
+              <svg viewBox="0 0 40 40" fill="none">
+                <path d="M20 4L36 13V27L20 36L4 27V13L20 4Z" stroke="url(#logoGrad2)" stroke-width="2" fill="none"/>
+                <path d="M20 10L30 16V24L20 30L10 24V16L20 10Z" fill="url(#logoGrad2)" opacity="0.3"/>
+                <circle cx="20" cy="20" r="4" fill="url(#logoGrad2)"/>
+                <defs>
+                  <linearGradient id="logoGrad2" x1="4" y1="4" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#a855f7"/>
+                    <stop offset="100%" stop-color="#06b6d4"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+            <span class="logo-text">موزوفيتش<span class="logo-accent"> ميديا</span></span>
+          </a>
+          <p class="footer-tagline">منصة صناعة المحتوى الرقمي <br />المدعومة بالذكاء الاصطناعي</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 00-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 00.5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 002.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 002.1-2.1C24 15.9 24 12 24 12s0-3.9-.5-5.8zM9.7 15.5v-7l6.3 3.5-6.3 3.5z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="X/Twitter">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.3 1.5h3.4L14.4 9.9 23 22.5h-7.2l-5.2-6.8-5.9 6.8H1.3l8-9L.7 1.5h7.3l4.7 6.2 5.6-6.2zm-1.2 18.9h1.9L6.8 3.4H4.8l12.3 17z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 3.3.2 4.8 1.7 5 5 .1 1.3.1 1.6.1 4.8 0 3.2 0 3.6-.1 4.8-.2 3.3-1.7 4.8-5 5-1.3.1-1.6.1-4.9.1-3.2 0-3.6 0-4.8-.1-3.3-.2-4.8-1.7-5-5C2.1 15.6 2 15.2 2 12s0-3.6.1-4.8c.2-3.3 1.7-4.8 5-5C8.4 2.2 8.8 2.2 12 2.2zM12 7a5 5 0 100 10A5 5 0 0012 7zm6.5-.3a1.2 1.2 0 11-2.4 0 1.2 1.2 0 012.4 0zM12 9a3 3 0 110 6 3 3 0 010-6z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="TikTok">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.6 3.3a4.5 4.5 0 01-4-4h-3.2v13.5a2.7 2.7 0 11-2.7-2.7c.3 0 .5 0 .8.1V6.9a6 6 0 00-.8-.1 6 6 0 000 12 5.9 5.9 0 005.9-5.9V8a7.6 7.6 0 004.5 1.4V6.2a4.5 4.5 0 01-1 .3V3.3h.5z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-links-grid">
+          <div class="footer-col">
+            <h4>المنتج</h4>
+            <ul>
+              <li><a href="#">الميزات</a></li>
+              <li><a href="#">الأسعار</a></li>
+              <li><a href="#">API</a></li>
+              <li><a href="#">تحديثات</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>الشركة</h4>
+            <ul>
+              <li><a href="#">من نحن</a></li>
+              <li><a href="#">المدونة</a></li>
+              <li><a href="#">الوظائف</a></li>
+              <li><a href="#">اتصل بنا</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>المساعدة</h4>
+            <ul>
+              <li><a href="#">مركز الدعم</a></li>
+              <li><a href="#">الوثائق</a></li>
+              <li><a href="#">المجتمع</a></li>
+              <li><a href="#">الحالة</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>القانونية</h4>
+            <ul>
+              <li><a href="#">الخصوصية</a></li>
+              <li><a href="#">الشروط</a></li>
+              <li><a href="#">الكوكيز</a></li>
+              <li><a href="#">الترخيص</a></li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2025 موزوفيتش ميديا استوديو. جميع الحقوق محفوظة.</p>
+        <p>صُنع بـ ❤️ للمبدعين العرب</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
